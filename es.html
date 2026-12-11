@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TaktPad: cronómetro de estudio de tiempos y balanceo de líneas para iPhone y iPad</title>
+<meta name="description" content="TaktPad es un cronómetro de estudio de tiempos y una app de balanceo de líneas para iPhone y iPad. Cronometra cada estación, ve en un gráfico yamazumi cuál no cumple el takt y arrastra trabajo entre estaciones para balancear la línea. Sin cuenta.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#FFC20E">
+<link rel="canonical" href="https://jmoser130.github.io/taktpad/es.html">
+<link rel="alternate" hreflang="en" href="https://jmoser130.github.io/taktpad/">
+<link rel="alternate" hreflang="es" href="https://jmoser130.github.io/taktpad/es.html">
+<link rel="alternate" hreflang="x-default" href="https://jmoser130.github.io/taktpad/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TaktPad">
+<meta property="og:title" content="TaktPad: cronómetro de estudio de tiempos y balanceo de líneas para iPhone y iPad">
+<meta property="og:description" content="TaktPad es un cronómetro de estudio de tiempos y una app de balanceo de líneas para iPhone y iPad. Cronometra cada estación, ve en un gráfico yamazumi cuál no cumple el takt y arrastra trabajo entre estaciones para balancear la línea. Sin cuenta.">
+<meta property="og:url" content="https://jmoser130.github.io/taktpad/es.html">
+<meta property="og:image" content="https://jmoser130.github.io/taktpad/icon.png">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "TaktPad", "operatingSystem": "iOS, iPadOS", "applicationCategory": "BusinessApplication", "description": "TaktPad es un cronómetro de estudio de tiempos y una app de balanceo de líneas para iPhone y iPad. Cronometra cada estación, ve en un gráfico yamazumi cuál no cumple el takt y arrastra trabajo entre estaciones para balancear la línea. Sin cuenta.", "url": "https://jmoser130.github.io/taktpad/es.html", "image": "https://jmoser130.github.io/taktpad/icon.png", "inLanguage": "es"}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="favicon.png" alt=""><a class="brand" href="es.html">TaktPad</a>
+  <nav><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a><a href="terminos.html">Términos</a><a href="index.html" hreflang="en" lang="en">English</a></nav>
+</div></header>
+<main><div class="wrap">
+  <section class="hero">
+    <img class="icon" src="icon.png" alt="Ícono de la app TaktPad">
+    <h1>Ve qué estación no cumple el takt.</h1>
+    <p class="lead">Cronometra cada estación de la planta y ve, en un solo gráfico, cuál no cumple el takt y cómo rebalancear la línea. Sin cuenta y sin registro.</p>
+    <!-- App Store badge: add when the app has an App Store ID (no app ID yet).
+  Also add <meta name="apple-itunes-app" content="app-id=APP_ID"> to the head, and "downloadUrl" to the JSON-LD.
+  <a class="store" href="https://apps.apple.com/app/idAPP_ID"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-mx" alt="Descárgalo en el App Store" width="246" height="82"></a>
+  -->
+    <p class="muted note">Muy pronto en el App Store para iPhone y iPad.</p>
+  </section>
+
+  <svg class="yamazumi" viewBox="0 0 520 290" role="img" aria-label="Gráfico yamazumi de la línea de muestra: cuatro estaciones apiladas frente a una cinta amarilla de takt en 48,0 s. La estación 3 llega a 54,2 s, 6,2 s por encima del takt; las demás quedan debajo.">
+    <rect class="bar nva" x="50" y="238.0" width="80" height="22.0" rx="3"/>
+    <rect class="bar" x="50" y="200.0" width="80" height="36.0" rx="3"/>
+    <rect class="bar" x="50" y="128.0" width="80" height="70.0" rx="3"/>
+    <rect class="bar nva" x="50" y="96.0" width="80" height="30.0" rx="3"/>
+    <text x="90" y="280" text-anchor="middle">Estación 1</text>
+    <text x="90" y="88.0" text-anchor="middle" class="num">41,5 s</text>
+    <rect class="bar nva" x="165" y="240.0" width="80" height="20.0" rx="3"/>
+    <rect class="bar" x="165" y="182.0" width="80" height="56.0" rx="3"/>
+    <rect class="bar" x="165" y="134.0" width="80" height="46.0" rx="3"/>
+    <rect class="bar nva" x="165" y="110.0" width="80" height="22.0" rx="3"/>
+    <text x="205" y="280" text-anchor="middle">Estación 2</text>
+    <text x="205" y="102.0" text-anchor="middle" class="num">38,0 s</text>
+    <rect class="over" x="280" y="174.0" width="80" height="86.0" rx="3"/>
+    <rect class="over" x="280" y="142.0" width="80" height="30.0" rx="3"/>
+    <rect class="over" x="280" y="76.4" width="80" height="63.6" rx="3"/>
+    <rect class="over" x="280" y="45.2" width="80" height="29.2" rx="3"/>
+    <text x="320" y="280" text-anchor="middle">Estación 3</text>
+    <text x="320" y="37.2" text-anchor="middle" class="num">54,2 s</text>
+    <rect class="bar nva" x="395" y="214.0" width="80" height="46.0" rx="3"/>
+    <rect class="bar" x="395" y="184.4" width="80" height="27.6" rx="3"/>
+    <rect class="bar" x="395" y="140.4" width="80" height="42.0" rx="3"/>
+    <rect class="bar nva" x="395" y="112.4" width="80" height="26.0" rx="3"/>
+    <text x="435" y="280" text-anchor="middle">Estación 4</text>
+    <text x="435" y="104.4" text-anchor="middle" class="num">37,4 s</text>
+    <rect class="tape" x="30" y="66.0" width="470" height="8" rx="2"/>
+    <text x="500" y="60.0" text-anchor="end">takt 48,0 s</text>
+  </svg>
+  <p class="caption">La línea de muestra que viene con la app. La estación 3 está <span class="num">6,2 s</span> por encima del takt. Pasa un paso a la estación 4 y la línea queda “Equilibrada · <span class="num">1,8 s</span> de margen”.</p>
+
+  <div class="features">
+    <div class="feature"><h3>Balanceo de líneas en un gráfico yamazumi</h3><p>El trabajo de cada estación se apila paso a paso frente al takt, dibujado como una cinta amarilla de piso. Mantén presionado un bloque y arrástralo a otra estación, o usa Mover a. Las barras se reacomodan y todos los números se actualizan. Puedes deshacer y rehacer cada cambio.</p></div>
+    <div class="feature"><h3>Primero, el número que importa</h3><p>La diferencia del cuello de botella con el takt encabeza la pantalla, por ejemplo “+6,2 s sobre el takt”. Debajo: contenido de trabajo, operadores necesarios, eficiencia de balanceo, retraso de balanceo y producción por turno.</p></div>
+    <div class="feature"><h3>Cronómetro de estudio de tiempos</h3><p>Empieza un estudio con dos toques. El botón Vuelta es grande y está abajo, para usarlo con un pulgar o con guantes. Cronometraje continuo o repetitivo, Siguiente elemento, Pausa y Deshacer. Cada vuelta se guarda al momento.</p></div>
+    <div class="feature"><h3>Takt y tiempo estándar</h3><p>Takt a partir del tiempo disponible y la demanda por turno. Media, mínimo, máximo y desviación estándar de cada elemento, con valores atípicos marcados. La calificación de desempeño y los suplementos dan los tiempos normal y estándar.</p></div>
+    <div class="feature"><h3>Escenarios</h3><p>Guarda un rebalanceo como escenario con nombre y compara dos lado a lado. La línea de muestra está lista desde el primer uso, para que pruebes el balanceo antes de cronometrar nada.</p></div>
+    <div class="feature"><h3>Auditorías 5S, recorridos Gemba y acciones</h3><p>Auditorías 5S calificadas de 0 a 4, preguntas para recorridos Gemba y una plantilla inicial de recorrido de seguridad para adaptar a tu planta. Fotos que puedes marcar con círculos y flechas. Convierte un hallazgo en una acción con responsable y fecha.</p></div>
+    <div class="feature"><h3>Informes</h3><p>Informes PDF de estudios, balanceos de línea y auditorías, que compartes desde la hoja de compartir. Con Pro, exportación CSV con las vueltas originales y cada edición, y el nombre y logotipo de tu empresa en los informes.</p></div>
+    <div class="feature"><h3>Privada por diseño</h3><p>Sin cuenta, sin anuncios, sin analíticas y sin rastreo. Tu trabajo se queda en tu dispositivo y, si iCloud está activado, en tu iCloud privado. El nombre del operario es opcional.</p></div>
+  </div>
+
+  <h2>Gratis y Pro</h2>
+  <p>Gratis: estudios de tiempos ilimitados, takt y estadísticas por elemento, informes PDF, y balanceo de una línea propia (además de la línea de muestra), con hasta 2 escenarios guardados por línea.</p>
+  <p>TaktPad Pro agrega balanceo para todas las líneas, escenarios ilimitados, exportación CSV, plantillas de auditoría personalizadas, y tu nombre y logotipo en los informes. Pro es una suscripción de renovación automática, anual con prueba gratuita o mensual; los precios se muestran en la app antes de comprar. Adminístrala o cancélala en la configuración de tu cuenta de Apple. Si Pro termina, todo lo que hiciste se queda en tu dispositivo y puedes seguir viéndolo.</p>
+
+  <h2>¿Preguntas?</h2>
+  <p>Lee la <a href="soporte.html">página de soporte</a>, la <a href="privacidad.html">política de privacidad</a> y los <a href="terminos.html">términos de uso</a>, o escribe a <a href="mailto:support.vvdh@gmail.com">support.vvdh@gmail.com</a>.</p>
+</div></main>
+<footer><div class="wrap">
+  <a href="es.html">Inicio</a><a href="soporte.html">Soporte</a><a href="privacidad.html">Política de privacidad</a><a href="terminos.html">Términos de uso</a>
+  <p>Six Sigma es una marca registrada de Motorola Trademark Holdings, LLC. TaktPad no está afiliada ni respaldada por Motorola, OSHA, ISO, ASQ ni ningún organismo de certificación. Las demás marcas pertenecen a sus dueños. iPhone y iPad son marcas de Apple Inc., registradas en EE. UU. y en otros países.</p>
+  <p>&copy; 2026 Jason Moser</p>
+</div></footer>
+</body>
+</html>
